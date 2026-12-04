@@ -1,13 +1,13 @@
 {
-  "level_m_ngf": 642.01,
-  "measured_at": "2026-12-04T07:00:00Z",
-  "condition": "DELICATE",
+  "level_m_ngf": 642.04,
+  "measured_at": "2026-12-04T13:00:00Z",
+  "condition": "NO_INFORMATION",
   "thresholds": {
     "forbidden_below": 642.0,
     "delicate_below": 643.0,
     "normal_max": 650.0
   },
-  "fetched_at": "2026-12-04T07:44:24+00:00",
+  "fetched_at": "2026-12-04T16:50:54+00:00",
   "stale": false,
   "source": "EDF — Ma Rivière et Moi — Lac de Vassivière",
   "source_url": "https://mariviereetmoi.edf.fr/#/map/place/PRACTICABILITY/31856100"
